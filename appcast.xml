@@ -3,16 +3,16 @@
     <channel>
         <title>Coach Tagger</title>
         <item>
-            <title>1.0.1</title>
-            <pubDate>Wed, 16 Dec 2026 11:45:57 +0100</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>1.0.1</sparkle:shortVersionString>
+            <title>1.1</title>
+            <pubDate>Wed, 16 Dec 2026 13:10:31 +0100</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink sparkle:edSignature="5+kttTN/iege8bGgzlPZjgxnyQpC7O/XdwE6dzQaP9SVEn1rl+sVSWNDv13fJxLbT0mdXAhxB1GChiC8Ml39Aw==" sparkle:length="143">https://oliver2233-s.github.io/coach-tagger-updates/Coach-Tagger-1.0.1.md</sparkle:releaseNotesLink>
-            <enclosure url="https://www.dropbox.com/scl/fi/09fthqvi20f88gpwy2k38/Coach-Tagger-1.0.1.zip?rlkey=3mocq9x10sj143cp0s07300lx&amp;dl=1" length="11897751" type="application/octet-stream" sparkle:edSignature="Fw5d2+5bVJ6EC0pizmjDmiK5a2T1WV1y/KuO8tVGr62LsfBpAiK1liNnHopcy6RLWIoVCZmuaZ3lj9XhPoArCg=="/>
+            <sparkle:releaseNotesLink sparkle:edSignature="9RnhKxwyEO8zxE2VIFgX8MzNZmAb8B5lTELWXXVvDm4+Fw7zN348RwC/UTciATDEo5ZT1MeFZvYjLWSOV5wWBg==" sparkle:length="813">https://oliver2233-s.github.io/coach-tagger-updates/Coach-Tagger-1.1.md</sparkle:releaseNotesLink>
+            <enclosure url="https://www.dropbox.com/scl/fi/l4kaae11md0gj7jvsyr2u/Coach-Tagger-1.1.zip?rlkey=12ypthm182h00ppo3nx9mpff6&amp;dl=1" length="11953745" type="application/octet-stream" sparkle:edSignature="VVaPGNCYqXLDeZ29vEqocHSt9Q8qspnGobEThR4G9HjbvNkNCURMiGdZjrasFsf1jiHTZag7mjL4oYkzwETEAg=="/>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: FFvpVWKoaBhWCwvZecT3lHmJIXlSsvSdaxLdvfhJOFSXwu7TgPMPH1Tpf3SBg7h/qdh4F4CuVy7gsynmDwNZCw==
-length: 1107
+edSignature: Xrr0P6+RibrpwNY3sEHQVkPJT688jZRIUl87lVs8E18z5q1hD6rzKCeatAdCmk6bjODiC0r2Kd+IZBDmjO4bBA==
+length: 1099
 -->
