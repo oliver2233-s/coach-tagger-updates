@@ -1,0 +1,17 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Coach Tagger</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Wed, 16 Dec 2026 11:16:44 +0100</pubDate>
+            <sparkle:version>1</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://www.dropbox.com/scl/fi/dyizt89wsczavf2e6c6pc/Coach-Tagger-1.0.zip?rlkey=45rmyt4f0g014goqnmibiande&amp;dl=1" length="11897672" type="application/octet-stream" sparkle:edSignature="W29N3ANhSQPDwnCLl6hQdqG/RjxW1cF9/5/mHuaFHEUbSwuMhJ6KfV9rr+Rvjs/QSZOxyWQ0iXc1vGXzkGGYDA=="/>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: BHuS/QMF9n0JgilIV9vhGxvKS0+nWSe9phTWqFbUmw8tb225c+4AcwWzf9dgk/zhwzNVSYcH2CbVUBVHRV/zCw==
+length: 830
+-->
