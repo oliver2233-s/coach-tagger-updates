@@ -3,16 +3,16 @@
     <channel>
         <title>Coach Tagger</title>
         <item>
-            <title>1.1</title>
-            <pubDate>Wed, 16 Dec 2026 13:10:31 +0100</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>1.1</sparkle:shortVersionString>
+            <title>1.2</title>
+            <pubDate>Thu, 17 Dec 2026 13:32:25 +0100</pubDate>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink sparkle:edSignature="9RnhKxwyEO8zxE2VIFgX8MzNZmAb8B5lTELWXXVvDm4+Fw7zN348RwC/UTciATDEo5ZT1MeFZvYjLWSOV5wWBg==" sparkle:length="813">https://oliver2233-s.github.io/coach-tagger-updates/Coach-Tagger-1.1.md</sparkle:releaseNotesLink>
-            <enclosure url="https://www.dropbox.com/scl/fi/l4kaae11md0gj7jvsyr2u/Coach-Tagger-1.1.zip?rlkey=12ypthm182h00ppo3nx9mpff6&amp;dl=1" length="11953745" type="application/octet-stream" sparkle:edSignature="VVaPGNCYqXLDeZ29vEqocHSt9Q8qspnGobEThR4G9HjbvNkNCURMiGdZjrasFsf1jiHTZag7mjL4oYkzwETEAg=="/>
+            <sparkle:releaseNotesLink sparkle:edSignature="QkpLCdsnpcrnArOx8kChv3ppiF6w0sorBqIgrHmvwMYRY5qmUPgS7dbsUw7fm/oVanIyYmKhMMpyc9lw4GZhBg==" sparkle:length="789">https://oliver2233-s.github.io/coach-tagger-updates/Coach-Tagger-1.2.md</sparkle:releaseNotesLink>
+            <enclosure url="https://www.dropbox.com/scl/fi/v4zioinugh87qe669h6sy/Coach-Tagger-1.2.zip?rlkey=dz1wp04hzm9jfxry7c8tdo8qh&amp;dl=1" length="12074909" type="application/octet-stream" sparkle:edSignature="55h5eaU9I3HTNMWBJVTRFR8HgmsLJn2VY2QqYUUzSdechwdod3UEHotX8RkLMKwuzlYp+O4Linp8R32AZKviCQ=="/>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Xrr0P6+RibrpwNY3sEHQVkPJT688jZRIUl87lVs8E18z5q1hD6rzKCeatAdCmk6bjODiC0r2Kd+IZBDmjO4bBA==
+edSignature: s7+fb4FNwWLnaR6+yQDA1w5jDoSVvRHPpWiD9YR61zN6USotfP2BijwMYpaiaJ3+NI8JWBfj5JC1lE5MQykeAA==
 length: 1099
 -->
