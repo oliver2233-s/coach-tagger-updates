@@ -3,16 +3,16 @@
     <channel>
         <title>Coach Tagger</title>
         <item>
-            <title>1.2</title>
-            <pubDate>Thu, 17 Dec 2026 13:32:25 +0100</pubDate>
-            <sparkle:version>4</sparkle:version>
-            <sparkle:shortVersionString>1.2</sparkle:shortVersionString>
+            <title>1.3</title>
+            <pubDate>Sat, 19 Dec 2026 15:11:43 +0100</pubDate>
+            <sparkle:version>5</sparkle:version>
+            <sparkle:shortVersionString>1.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink sparkle:edSignature="QkpLCdsnpcrnArOx8kChv3ppiF6w0sorBqIgrHmvwMYRY5qmUPgS7dbsUw7fm/oVanIyYmKhMMpyc9lw4GZhBg==" sparkle:length="789">https://oliver2233-s.github.io/coach-tagger-updates/Coach-Tagger-1.2.md</sparkle:releaseNotesLink>
-            <enclosure url="https://www.dropbox.com/scl/fi/v4zioinugh87qe669h6sy/Coach-Tagger-1.2.zip?rlkey=dz1wp04hzm9jfxry7c8tdo8qh&amp;dl=1" length="12074909" type="application/octet-stream" sparkle:edSignature="55h5eaU9I3HTNMWBJVTRFR8HgmsLJn2VY2QqYUUzSdechwdod3UEHotX8RkLMKwuzlYp+O4Linp8R32AZKviCQ=="/>
+            <sparkle:releaseNotesLink sparkle:edSignature="1iBJ3AfHfe8WxVJnHUaFjpdwV2zZ5GA9UASjrK5hh4wEC6Ib03wXncun1WZgoUJPVA4o1ZLo/7B5KNBT1bw3Aw==" sparkle:length="1120">https://oliver2233-s.github.io/coach-tagger-updates/Coach-Tagger-1.3.md</sparkle:releaseNotesLink>
+            <enclosure url="https://www.dropbox.com/scl/fi/ixppybp33wdh6heuocdr2/Coach-Tagger-1.3.zip?rlkey=lhni9easgo64urjp7pf7joos7&amp;dl=1" length="12409451" type="application/octet-stream" sparkle:edSignature="cSIOPaS1sFHzQK1gfA5zPkbnK+MQ4kWCAUPReHzEFEOQ8j1WvFgmwp0RHYkrDbk0Tu8INwVwsEt4tzCnfs/nAw=="/>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: s7+fb4FNwWLnaR6+yQDA1w5jDoSVvRHPpWiD9YR61zN6USotfP2BijwMYpaiaJ3+NI8JWBfj5JC1lE5MQykeAA==
-length: 1099
+edSignature: LMsTthaUnRKIsUTBuZUbUZ93sDZK+svVvDGm17olygH2Am4VGV1fFFJ/dgQpSKKAvtUaGeaXvYsTDI72CGCrDQ==
+length: 1100
 -->
