@@ -3,16 +3,16 @@
     <channel>
         <title>Coach Tagger</title>
         <item>
-            <title>1.4</title>
-            <pubDate>Wed, 23 Dec 2026 22:38:20 +0100</pubDate>
-            <sparkle:version>6</sparkle:version>
-            <sparkle:shortVersionString>1.4</sparkle:shortVersionString>
+            <title>1.4.1</title>
+            <pubDate>Thu, 31 Dec 2026 17:15:32 +0100</pubDate>
+            <sparkle:version>7</sparkle:version>
+            <sparkle:shortVersionString>1.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink sparkle:edSignature="9f+bRUwhPVki2RL4aJryenMWh7j/+d5mQ6POZFzadqAP7S7lSUhIuVr4v+f9SafmVC7G75GXJ7s7SKQzUSKlAg==" sparkle:length="1079">https://oliver2233-s.github.io/coach-tagger-updates/Coach-Tagger-1.4.md</sparkle:releaseNotesLink>
-            <enclosure url="https://www.dropbox.com/scl/fi/xb0ddndmxooe6mmierkgi/Coach-Tagger-1.4.zip?rlkey=1lduh5lusythf9a6djrdek89d&amp;dl=1" length="12532307" type="application/octet-stream" sparkle:edSignature="PkM/xBo/WDnmVExjbC5ccolDcccQ+leb1HeZt/cMWwN+hoGHPntqwhmtMJloOk7jVbKrI+RtXhYHfRBf24bCCQ=="/>
+            <sparkle:releaseNotesLink sparkle:edSignature="IULv8vQCk6ZGQgZYgl6ezTQnIaTRqvyiuR89Xhykg5NjeaFo6ZJa4K0SxKw+J/rafoS4LeQ5JruwwB+oSRNjCw==" sparkle:length="498">https://oliver2233-s.github.io/coach-tagger-updates/Coach-Tagger-1.4.1.md</sparkle:releaseNotesLink>
+            <enclosure url="https://www.dropbox.com/scl/fi/12rzdtpf0u3rj8tpy668m/Coach-Tagger-1.4.1.zip?rlkey=3183g3adp41d4j8gteybyhy1p&amp;dl=1" length="12550508" type="application/octet-stream" sparkle:edSignature="5zgd12zHtQePuSX+vf9aaIacqvxqTnXII4RytWkWpZK3SPiSikYWC+IiBly0ZYCWgJOIar/NnGjDhscqlTZyBA=="/>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Lg+zvJ6AgxKID593uZQRGFcOuBxS+S1ipKrrs2fbODZ4PENBdksTm1u1j/OH59JvU+PtwnZd4MyrknYv22eqBw==
-length: 1100
+edSignature: +1U1f4Xgs9O/MeEz0UPVfkCwWwE8R1YfqAMj8HbYcw5Xpz/4eArBtBH8wH918w0AN47pPEyw42AyYz3oKUqYDA==
+length: 1107
 -->
